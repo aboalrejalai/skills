@@ -1,82 +1,54 @@
-# Abo Alrejal Agentic Skills Hub
+# Abo Alrejal Skills
 
-> *Curated, high-performance modular skills and prompt guidelines for AI coding agents.*
+> Curated, focused AI coding agent skills by **Mohammed Abo Alrejal**.
 
-This repository contains a premium, developer-focused collection of agentic skills optimized for **Claude Code, Cursor, Antigravity IDE, and Gemini CLI**. 
-
-Unlike massive, unorganized prompt libraries, this hub is curated to provide precise instructions and strict quality gates for your daily development workflows.
+Browse the full curated catalog (both my own skills and hand-picked open-source skills) with Arabic & English descriptions, install commands, and live previews at **[aboalrejal.com/skills](https://aboalrejal.com/skills)**.
 
 ---
 
-## ⚡ Quick Start & Installation
+## Quick Install
 
-Install these skills globally or locally into your active developer workspace using the official Vercel **Skills CLI**:
+Install interactively with the Skills CLI:
 
-### 1. Interactive Installation (Recommended)
-To browse and select which skills to install:
 ```bash
-npx skills add aboalrejal-ai/skills
+npx skills add aboalrejalai/skills
 ```
 
-### 2. Direct Skill Installation
-To install a specific skill directly (e.g., `clean-code-guard`):
+Install a specific skill:
+
 ```bash
-npx skills add aboalrejal-ai/skills --skill clean-code-guard
+npx skills add aboalrejalai/skills --skill clean-code-guard
 ```
 
-### 3. List Available Skills
-To view all skills in this package without installing them:
+List available skills in this repository:
+
 ```bash
-npx skills add aboalrejal-ai/skills --list
+npx skills add aboalrejalai/skills --list
 ```
 
 ---
 
-## 🛡️ Curated Core Skills (The 5 Active Guards)
+## Included Skills (5 Active Quality Guards)
 
-These second-pass quality gates catch systematic failure modes of AI-generated code, tests, and documentation before shipping:
+Second-pass review gates designed to catch common failure modes in AI-generated code, tests, and documentation before shipping:
 
-| Skill ID | Command / Trigger | Description |
+| Skill | Category | Description |
 | :--- | :--- | :--- |
-| `clean-code-guard` | `$clean-code-guard` | Applies Clean Code, SOLID, DRY/KISS/YAGNI, and checks for AI code smells. |
-| `test-guard` | `$test-guard` | Quality gate for tests (mocking boundaries, duplicate tests, test bloat). |
-| `docs-guard` | `$docs-guard` | Verifies doc accuracy and prevents documentation-vs-code drift. |
-| `wp-guard` | `$wp-guard` | Enforces WordPress security (nonces, escaping, sanitization, core APIs). |
-| `woo-guard` | `$woo-guard` | Enforces WooCommerce standards (HPOS compatibility, CRUD over meta, secure checkout). |
+| [`clean-code-guard`](skills/clean-code-guard/SKILL.md) | Core Guards | Enforces Clean Code, SOLID, DRY/KISS/YAGNI, and flags AI-generated code smells. |
+| [`test-guard`](skills/test-guard/SKILL.md) | Core Guards | Reviews test suites for duplicate tests, bloat, and broken mocking boundaries. |
+| [`docs-guard`](skills/docs-guard/SKILL.md) | Core Guards | Verifies READMEs, API docs, and docstrings against source code to prevent drift. |
+| [`wp-guard`](skills/wp-guard/SKILL.md) | WordPress Guards | Enforces WordPress security (nonces, escaping, sanitization, core APIs). |
+| [`woo-guard`](skills/woo-guard/SKILL.md) | WordPress Guards | Enforces WooCommerce standards (HPOS compatibility, CRUD APIs, secure checkout). |
 
 ---
 
-## ⚙️ Development & Update Guide (للإضافة والتحديث)
+## More Curated Skills
 
-Follow these simple steps when adding new skills or updating the catalog:
-
-### 1. How to Add a New Skill manually
-1. Create a new directory under `skills/` using lowercase and hyphens:
-   ```text
-   skills/my-new-skill/
-   ```
-2. Inside that directory, create a `SKILL.md` file containing the YAML frontmatter and rules:
-   ```markdown
-   ---
-   name: my-new-skill
-   description: "A short description of what this skill does."
-   category: "category-name"
-   risk: "safe"
-   ---
-   # My New Skill Rules...
-   ```
-
-### 2. How to Update the Indexes and Web UI Catalog
-Whenever you add, modify, or delete a skill, run this command in the project root:
-```bash
-npm run sync:all && npm run app:setup
-```
-
-**What this command does:**
-* `npm run sync:all`: Validates the skills, updates the main index files (`skills_index.json` and `data/skills_index.json`), and regenerates index metadata.
-* `npm run app:setup`: Mirrors the updated database to the web application public directory (`apps/web-app/public/skills.json`) so the changes show up in your local web browser interface immediately.
+Looking for the other skills I use and explain (such as `kickoff-slides`, `affinity-mcp`, `delegate-skills`, `ui-ux-pro-max`, `taste-skill`, `impeccable`, `agent-reach`, and `spec-kit`)?  
+Visit **[aboalrejal.com/skills](https://aboalrejal.com/skills)** (or English at **[aboalrejal.com/en/skills](https://aboalrejal.com/en/skills)**).
 
 ---
 
-## 📄 License
-Released under the [MIT License](LICENSE). Curated by **Mohammed Abo Alrejal**.
+## License
+
+Released under the [MIT License](LICENSE). Maintained by **Mohammed Abo Alrejal**.

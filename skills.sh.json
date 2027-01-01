@@ -18,6 +18,13 @@
         "wp-guard",
         "woo-guard"
       ]
+    },
+    {
+      "title": "Islamic Apps",
+      "description": "Build Islamic apps and websites from tested sources.",
+      "skills": [
+        "tmaninah-developers"
+      ]
     }
   ]
 }

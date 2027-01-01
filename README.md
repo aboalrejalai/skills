@@ -28,9 +28,9 @@ npx skills add aboalrejalai/skills --list
 
 ---
 
-## Included Skills (5 Active Quality Guards)
+## Included Skills
 
-Second-pass review gates designed to catch common failure modes in AI-generated code, tests, and documentation before shipping:
+`tmaninah-developers` helps an agent build an Islamic app or website from [Tmaninah's open library](https://tmaninah.com/en/developers/) of tested sources. The five guards are second-pass review gates designed to catch common failure modes in AI-generated code, tests, and documentation before shipping:
 
 | Skill | Category | Description |
 | :--- | :--- | :--- |
@@ -39,6 +39,7 @@ Second-pass review gates designed to catch common failure modes in AI-generated 
 | [`docs-guard`](skills/docs-guard/SKILL.md) | Core Guards | Verifies READMEs, API docs, and docstrings against source code to prevent drift. |
 | [`wp-guard`](skills/wp-guard/SKILL.md) | WordPress Guards | Enforces WordPress security (nonces, escaping, sanitization, core APIs). |
 | [`woo-guard`](skills/woo-guard/SKILL.md) | WordPress Guards | Enforces WooCommerce standards (HPOS compatibility, CRUD APIs, secure checkout). |
+| [`tmaninah-developers`](skills/tmaninah-developers/SKILL.md) | Islamic Apps | Builds Islamic apps and websites with real, tested sources for the Quran, hadith, adhkar, prayer times and more. |
 
 ---
 
